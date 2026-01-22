@@ -1,4 +1,4 @@
-# HCLTech QA Automation Project: Authentication Web App Testing
+#  QA Automation Project: Authentication Web App Testing
 
 ## Project Description
 
